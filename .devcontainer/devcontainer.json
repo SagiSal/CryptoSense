@@ -1,0 +1,6 @@
+{
+  "name": "CryptoSense Dev",
+  "image": "mcr.microsoft.com/devcontainers/java:21",
+  "forwardPorts": [9092, 6379, 5432, 8090, 8080],
+  "postCreateCommand": "java -version"
+}
