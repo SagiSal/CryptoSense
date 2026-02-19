@@ -1,6 +1,11 @@
 {
   "name": "CryptoSense Dev",
   "image": "mcr.microsoft.com/devcontainers/java:21",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "moby": false
+    }
+  },
   "forwardPorts": [9092, 6379, 5432, 8090, 8080],
-  "postCreateCommand": "java -version"
+  "postCreateCommand": "apt-get update && apt-get install -y git-lfs && java -version"
 }
